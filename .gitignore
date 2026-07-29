@@ -1,0 +1,4 @@
+node_modules
+dist
+skill-memory-mcp/data/
+skill-memory-mcp/backend/app/__pycache__/

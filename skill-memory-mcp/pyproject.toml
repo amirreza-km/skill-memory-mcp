@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skill-memory-mcp"
+version = "0.1.0"
+description = "A universal self-improving skill memory layer for AI coding agents."
+readme = "README.md"
+authors = [
+    { name = "Jules" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp",
+    "pydantic",
+    "sqlalchemy",
+    "chromadb",
+    "sentence-transformers",
+    "fastapi",
+    "uvicorn",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+]
